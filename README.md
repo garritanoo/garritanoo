@@ -14,8 +14,8 @@ Sou graduado em Comunicação Social e atuei por anos como Designer Gráfico, We
 ### Conecte-se
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-181717?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
-[![Gmail](https://img.shields.io/badge/GMAIL-181717?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:seu-email@gmail.com)
-[![Portfólio Web](https://img.shields.io/badge/PORTFÓLIO_WEB-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://garritanoo.github.io)
+[![Gmail](https://img.shields.io/badge/GMAIL-181717?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:garritanoo@gmail.com)
+[![Portfólio Web](https://img.shields.io/badge/PORTFÓLIO_WEB-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://garritanoo.github.io/portfolio_projetos)
 
 ---
 
@@ -46,9 +46,11 @@ Sou graduado em Comunicação Social e atuei por anos como Designer Gráfico, We
 
 | Projeto | Foco de Negócio | Stack | Acesso |
 | :--- | :--- | :--- | :--- |
-| **Fome Zero** | Análise global de marketplaces de restaurantes para suporte à expansão | `Python` `Pandas` `Streamlit` | [![Visualizar](https://img.shields.io/badge/VISUALIZAR-181717?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)](LINK_DO_SEU_APP_FOME_ZERO) |
-| **Cury Company** | Painel gerencial de métricas de entrega, logística e desempenho de parceiros | `Python` `Pandas` `Streamlit` | [![Visualizar](https://img.shields.io/badge/VISUALIZAR-181717?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)](LINK_DO_SEU_APP_CURY_COMPANY) |
-| **Dashboard Comercial (CEDERJ)** | ETL no Power Query, modelagem dimensional e KPIs de Faturamento, Custo e Lucro | `Power BI` `DAX` `Power Query` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](LINK_DO_REPO_POWERBI_1) |
+| **Gestão de Tesouraria (TOTVS)** | Fluxo de caixa, liquidez por banco, instrumentos financeiros e margem líquida | `Power BI` `DAX` `UI/UX` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-cederj/tree/main/02-totvs) |
+| **Contas a Receber (TransportaTudo)** | Monitoramento de recebíveis, inadimplência, dias médios de atraso e Top clientes | `Power BI` `DAX` `Power Query` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-cederj/tree/main/03-transportatudo) |
+| **Análise Comercial & Financeira (Hight Tech)** | ETL no Power Query, modelagem dimensional e KPIs de Faturamento, Custo e Lucro | `Power BI` `DAX` `Power Query` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-cederj/tree/main/01-high-tech) |
+| **Cury Company** | Painel gerencial de métricas de entrega, logística e desempenho de parceiros | `Python` `Pandas` `Streamlit` | [![Visualizar](https://img.shields.io/badge/VISUALIZAR-181717?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)](https://garritanoo-cury-company.streamlit.app/) |
+| **Fome Zero** | Inteligência de mercado global de restaurantes para suporte à expansão | `Python` `Pandas` `Streamlit` | [![Visualizar](https://img.shields.io/badge/VISUALIZAR-181717?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)](https://garritanoo-fome-zero.streamlit.app/) |
 
 *(Em breve: novos dashboards executivos em Power BI e projetos aplicados de Machine Learning)*
 
@@ -61,9 +63,3 @@ Sou graduado em Comunicação Social e atuei por anos como Designer Gráfico, We
 ![Github](https://img.shields.io/badge/github-1B1C1E?style=for-the-badge&logo=github&logoColor=EEE)
 ![Streamlit](https://img.shields.io/badge/streamlit-1B1C1E?style=for-the-badge&logo=streamlit&logoColor=red)
 ![PowerBi](https://img.shields.io/badge/powerbi-1B1C1E?style=for-the-badge&logo=powerbi&logoColor=blue)
-
-## Projetos
-|Tipo do Projeto | Nome do Projeto | Link |
-| -- | -- | -- | 
-| Dashboard | Fome Zero| [![Streamlit](https://img.shields.io/badge/Visualzar-303030?style=for-the-badge&logo=streamlit&logoColor=red)](https://garritanoo-fome-zero.streamlit.app/)|
-| Dashboard | Cury Company| [![Streamlit](https://img.shields.io/badge/Visualzar-303030?style=for-the-badge&logo=streamlit&logoColor=red)](https://garritanoo-cury-company.streamlit.app/)|
