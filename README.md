@@ -53,13 +53,3 @@ Sou graduado em Comunicação Social e atuei por anos como Designer Gráfico, We
 | **Fome Zero** | Inteligência de mercado global de restaurantes para suporte à expansão | `Python` `Pandas` `Streamlit` | [![Visualizar](https://img.shields.io/badge/VISUALIZAR-181717?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)](https://garritanoo-fome-zero.streamlit.app/) |
 
 *(Em breve: novos dashboards executivos em Power BI e projetos aplicados de Machine Learning)*
-
-## Habilidades
-![Python](https://img.shields.io/badge/python-1B1C1E?style=for-the-badge&logo=python&logoColor=0E76A8)
-![Pandas](https://img.shields.io/badge/Pandas-1B1C1E?style=for-the-badge&logo=pandas&logoColor=green)
-![Jupyter](https://img.shields.io/badge/Jupyter-1B1C1E?style=for-the-badge&logo=jupyter&logoColor=dark-orange)
-![Sqlite](https://img.shields.io/badge/Sqlite-1B1C1E?style=for-the-badge&logo=Sqlite&logoColor=0E76A8)
-![Git](https://img.shields.io/badge/git-1B1C1E?style=for-the-badge&logo=git&logoColor=ORANGE)
-![Github](https://img.shields.io/badge/github-1B1C1E?style=for-the-badge&logo=github&logoColor=EEE)
-![Streamlit](https://img.shields.io/badge/streamlit-1B1C1E?style=for-the-badge&logo=streamlit&logoColor=red)
-![PowerBi](https://img.shields.io/badge/powerbi-1B1C1E?style=for-the-badge&logo=powerbi&logoColor=blue)
