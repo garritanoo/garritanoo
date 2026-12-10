@@ -53,3 +53,7 @@ Sou graduado em Comunicação Social e atuei por anos como Designer Gráfico, We
 | **Fome Zero** | Inteligência de mercado global de restaurantes para suporte à expansão | `Python` `Pandas` `Streamlit` | [![Visualizar](https://img.shields.io/badge/VISUALIZAR-181717?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)](https://garritanoo-fome-zero.streamlit.app/) |
 
 *(Em breve: novos dashboards executivos em Power BI e projetos aplicados de Machine Learning)*
+
+---
+
+<sub>📌 **Nota sobre Documentação:** A arquitetura de informação, revisão textual e padronização visual dos `README.md` deste portfólio foram estruturadas com o auxílio do **Google Gemini** como copiloto de produtividade e documentação técnica.</sub>
